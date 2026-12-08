@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Форма</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="HTML.webp" target="_blank"><img width="24px" src="HTML.webp" alt=""></a>
+                <a href="index.html">Главная</a>
+                <a href="passport.html">Паспорт</a>
+                <a href="box.html">Задача</a>
+                <a href="form.html">Форма</a>
+                <a href="https://developer.mozilla.org/ru/docs/Web/HTML">Документация</a>
+                <a href="HTML.webp" target="_blank">Картинка в новом окне</a>
+                <a href="img.html" target="_blank">Ссылка на другой сайт</a>
+                <a href="#rights">Требования</a>
+            </nav>
+        </header>
+        <main>
+            <h1>Форма</h1>
+            <form action="https://postman-echo.com" method="post">
+                <input type="hidden" name="id" value="1">
+                <p>Фамилия: <input type="text" placeholder="Иванов" name="surname" required></p>
+                <p>Имя: <input type="text" name="name" required></p>
+                <p>Отчество: <input type="email" name="middlename" required></p>
+                <p>Группа: <input type="text" name="group" required></p>
+                <p>E-Mail: <input type="text" name="email"></p>
+                <p>Возраст: <input type="number" min="7" max="120" name="age" required></p>
+                <input type="hidden" name="sex" value="Ж">
+                <p>Пол: <input type="radio" name="sex" value="Ж"> Ж <input type="radio" name="sex" value="М"> М</p>
+                <input type="hidden" name="lang" value="HTML">
+                <p>Языки: <input type="checkbox" name="lang" value="HTML"> HTML <input type="checkbox" name="lang" value="CSS"> CSS <input type="checkbox" name="lang" value="JS"> JS</p>
+                <p>Любимое животное: <select name="animal" id="">
+                    <option value="cat">Кошка</option>
+                    <option value="dog">Собака</option>
+                    <option value="idk">Не определился/-лась</option>
+                </select></p>
+                <p>О себе: <br> <textarea name="about" id="" placeholder="Давным-давно в далёкой галактике..."></textarea></p>
+                <p>Сегодняшняя дата: <input 
+                    type="date" 
+                    name="today" 
+                    value="2026-01-01" 
+                    min="1900-01-01" 
+                    max="2026-12-31"
+                ></p>
+                <p>Пароль от компьютера: <input type="password" name="password"></p>
+                <input type="submit" value="Проверить">
+            </form>
+        </main>
+        
+        <script src="form.js"></script>
+    </body>
+</html>
