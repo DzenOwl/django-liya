@@ -25,7 +25,8 @@ SECRET_KEY = 'django-insecure-$^+)z13$-0t6i$0$h-i1z0*d)dpfptrj++&_da4@x6v-p&ffp(
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+# добавляем локалхост в список разрешённых
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '']
 
 
 # Application definition
@@ -37,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'cats_or_not'                  # добавляем наше приложение в отслеживаемые
 ]
 
 MIDDLEWARE = [
@@ -53,9 +55,9 @@ ROOT_URLCONF = 'test_project.urls'
 
 TEMPLATES = [
     {
-        'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
-        'APP_DIRS': True,
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',   # как рендерятся шаблоны
+        'DIRS': [],                                                     # в каких папках Питон их ищет
+        'APP_DIRS': True,                                               # искать ли шаблоны в папке templates
         'OPTIONS': {
             'context_processors': [
                 'django.template.context_processors.request',
@@ -102,9 +104,9 @@ AUTH_PASSWORD_VALIDATORS = [
 # Internationalization
 # https://docs.djangoproject.com/en/6.1/topics/i18n/
 
-LANGUAGE_CODE = 'en-us'
-
-TIME_ZONE = 'UTC'
+# Язык, часовой пояс, настройка таймзон и перевода
+LANGUAGE_CODE = 'ru-ru'
+TIME_ZONE = 'Europe/Moscow'
 
 USE_I18N = True
 
@@ -115,7 +117,8 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
 STATIC_URL = 'static/'
-
+STATICFILES_DIRS = [BASE_DIR / 'static']
+STATIC_ROOT = BASE_DIR / 'staticfiles'  # для сбора статики на сервере
 
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
