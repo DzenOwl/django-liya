@@ -1,9 +1,12 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Главная</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
     <style>
         #lorem {
             width: 50px;
@@ -17,7 +20,7 @@
             <a href="index.html">Главная</a>
             <a href="box.html">Задача</a>
             <a href="https://developer.mozilla.org/ru/docs/Web/HTML">Документация</a>
-            <a href="HTML.webp" target="_blank">Картинка в новом окне</a>
+            <a href="{% static 'images/HTML.webp' %}" target="_blank">Картинка в новом окне</a>
             <a href="https://google.com" target="_blank">Ссылка на другой сайт</a>
             <a href="#rights">Права</a>
         </nav>
